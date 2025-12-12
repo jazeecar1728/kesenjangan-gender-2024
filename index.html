@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kesenjangan Gender di Dunia Kerja</title>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    :root{
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --shadow:0 6px 20px rgba(0,0,0,0.06);
+      --radius:12px;
+      font-family:Inter,Arial,sans-serif;
+    }
+
+    body{margin:0;background:var(--bg);color:#0f172a;}
+
+    /* Layout dua kolom rapi */
+    .container{
+      max-width:1100px;
+      margin:30px auto;
+      padding:0 20px;
+      display:grid;
+      grid-template-columns:1fr 300px;
+      gap:28px;
+    }
+
+    header{text-align:center;margin-bottom:10px;}
+    h1{margin:0;font-size:24px;}
+
+    .article{
+      background:var(--card);
+      padding:20px 26px;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      line-height:1.7;
+      text-align:justify;
+    }
+
+    .chart-box{
+      position:sticky;
+      top:20px;
+      background:var(--card);
+      padding:16px;
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      height:max-content;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:12px;
+    }
+
+    .chart-wrapper{
+      width:240px;
+      height:200px;
+    }
+
+    table{width:100%;border-collapse:collapse;margin-top:20px;}
+    th,td{padding:10px;border-bottom:1px solid #e5e7eb;}
+    th{color:var(--muted);text-align:left;}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kesenjangan Gender dalam Dunia Kerja (2022–2024)</h1>
+</header>
+
+<div class="container">
+
+  <!-- Artikel -->
+  <div class="article">
+    <p>Isu kesetaraan gender dalam dunia kerja masih menjadi pembahasan penting di Indonesia, terutama karena masih banyak perusahaan yang cenderung menghindari topik ini dalam proses penerimaan tenaga kerja baru. Padahal, persoalan ketenagakerjaan adalah salah satu faktor yang sangat berpengaruh terhadap pembangunan ekonomi nasional. Meskipun jumlah perempuan hampir setara dengan laki-laki, tingkat partisipasi mereka dalam angkatan kerja masih tertinggal jauh. Kondisi ini memperlihatkan bahwa kesenjangan gender masih menjadi persoalan besar yang belum dapat diatasi secara signifikan.</p>
+
+    <p>Fenomena ini penting untuk dikaji lebih dalam karena berkaitan erat dengan pemanfaatan sumber daya manusia, pemerataan kesempatan kerja, serta pencapaian tujuan pembangunan berkelanjutan atau SDGs. Data terbaru menunjukkan bahwa kesenjangan partisipasi antara laki-laki dan perempuan masih sangat jelas terlihat di level nasional. Partisipasi laki-laki tetap jauh lebih tinggi daripada perempuan, padahal perempuan juga memiliki potensi dan kemampuan yang sama untuk bekerja dan berkontribusi dalam dunia kerja.</p>
+
+    <p>Kesenjangan tersebut semakin terlihat dari Tingkat Partisipasi Angkatan Kerja (TPAK). Perempuan menghadapi berbagai hambatan seperti beban kerja domestik yang lebih besar, keterbatasan akses menuju pekerjaan formal, hingga norma sosial yang sering membatasi ruang gerak mereka. Perempuan yang sudah menikah dianggap tidak layak untuk bekerja karena harus mengurus suami dan anak, sementara laki-laki justru diharapkan untuk bekerja setelah menikah. Perbedaan persepsi ini menjadi hambatan besar bagi perempuan untuk melanjutkan karier mereka.</p>
+
+    <p>Di masyarakat, masih berkembang stigma yang merendahkan perempuan. Banyak perempuan dianggap hanya cocok menjadi ibu rumah tangga dan tidak berhak mengejar pendidikan tinggi maupun karier profesional. Tidak jarang perempuan mendengar ucapan seperti “melayani suami saja sudah cukup” atau “tidak perlu sekolah tinggi-tinggi,” padahal perempuan memiliki kemampuan yang tidak kalah dari laki-laki. Stigma inilah yang sering memutus kesempatan perempuan untuk berkembang.</p>
+
+    <p>Data terbaru memperlihatkan bahwa pada tahun 2024, TPAK laki-laki berada pada rentang 84–85 persen, sedangkan perempuan hanya mencapai 56,42 persen. Dalam sektor tenaga kerja formal, laki-laki mencapai 45,81 persen, sedangkan perempuan hanya 36,32 persen. Angka ini menunjukkan bahwa perempuan tidak lebih dari 60 persen dalam partisipasi kerja di tahun tersebut, sementara laki-laki selalu berada jauh di atasnya. Perbedaan ini menegaskan bahwa perempuan masih sangat tertinggal dalam dunia kerja.</p>
+
+    <p>Dari data tersebut terlihat bahwa perempuan menghadapi hambatan nyata dalam memasuki dunia kerja. Beban domestik yang lebih berat, norma sosial yang tidak setara, dan stigma gender menjadi faktor utama penyebab rendahnya partisipasi perempuan dalam angkatan kerja. Sementara laki-laki tidak dibebani oleh stigma tersebut, sehingga mereka lebih mudah diterima dalam dunia kerja. Pada sektor formal pun perempuan masih lebih sedikit terserap karena dianggap tidak pantas untuk bekerja setelah menikah atau memiliki anak.</p>
+
+    <p>Perempuan sering dianggap kurang layak bekerja terutama setelah menikah dan memiliki anak. Nilai budaya menempatkan laki-laki sebagai pencari nafkah utama, sementara perempuan lebih cocok mengurus rumah. Mayoritas pekerjaan rumah tangga, pengasuhan anak, dan urusan keluarga dibebankan kepada perempuan, sehingga waktu dan kesempatan mereka untuk mengembangkan karier menjadi sangat terbatas. Hal ini juga mempersempit peluang perempuan untuk memperoleh pekerjaan dengan gaji tinggi atau posisi yang lebih stabil.</p>
+
+    <p>Stigma seperti “perempuan harus tinggal di rumah,” “tidak perlu berkarier tinggi,” atau “lebih cocok melayani suami” membuat perempuan sulit untuk melanjutkan pendidikan maupun menembus pekerjaan formal. Hal ini berdampak pada rendahnya partisipasi perempuan dalam dunia kerja formal. Grafik menunjukkan bahwa partisipasi perempuan hanya mencapai 56,42 persen, sementara laki-laki mencapai 85 persen. Ini berarti potensi ekonomi perempuan belum termanfaatkan secara optimal, dan hal tersebut meningkatkan risiko kemiskinan serta ketergantungan ekonomi pada suami.</p>
+
+    <p>Dari sisi sosial, terus menurunnya representasi perempuan di dunia kerja memperkuat stereotip gender dan berpotensi menurunkan tingkat kesetaraan gender nasional. Rendahnya keterlibatan perempuan menyebabkan peluang mereka untuk berdaya dan berkontribusi terhadap pembangunan menjadi semakin terbatas.</p>
+
+    <p>Meskipun kesetaraan gender sulit dicapai dalam waktu singkat, terdapat beberapa upaya yang dapat dilakukan untuk memperbaiki keadaan. Di antaranya adalah meningkatkan edukasi dan kesadaran masyarakat terkait kesetaraan gender, pembagian beban domestik yang lebih adil, kebijakan perusahaan yang ramah gender seperti fleksibilitas kerja, peningkatan akses pendidikan dan pelatihan untuk perempuan, serta penguatan regulasi pemerintah terhadap diskriminasi dalam dunia kerja.</p>
+
+    <p>Kesenjangan gender dalam partisipasi dunia kerja masih menjadi persoalan besar di Indonesia. Data TPAK dan tenaga kerja formal tahun 2024 menunjukkan gap yang sangat signifikan antara laki-laki dan perempuan. Penyebabnya tidak hanya berasal dari faktor sosial, tetapi juga struktural dan minimnya dukungan kebijakan. Karena itu, upaya bersama dari pemerintah, masyarakat, dan dunia usaha sangat diperlukan untuk meningkatkan partisipasi kerja perempuan dan menciptakan pembangunan yang lebih inklusif.</p>
+
+    <h3 style="margin-top:28px">Tabel Data (2024)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Indikator</th>
+          <th>Laki-laki (%)</th>
+          <th>Perempuan (%)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>TPAK 2024</td>
+          <td>85.00</td>
+          <td>56.42</td>
+        </tr>
+        <tr>
+          <td>Tenaga Kerja Formal 2024</td>
+          <td>45.81</td>
+          <td>36.32</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Sidebar Grafik -->
+  <div class="chart-box">
+    <h4 style="margin:0;font-size:15px">Grafik Perbandingan</h4>
+    <div class="chart-wrapper">
+      <canvas id="barChart"></canvas>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const data = {
+    labels: ["TPAK 2024", "Tenaga Kerja Formal 2024"],
+    male: [85.00, 45.81],
+    female: [56.42, 36.32]
+  };
+
+  const ctxBar = document.getElementById('barChart').getContext('2d');
+  new Chart(ctxBar, {
+    type: 'bar',
+    data: {
+      labels: data.labels,
+      datasets: [
+        {
+          label: 'Laki-laki (%)',
+          data: data.male,
+          backgroundColor: 'rgba(43,110,246,0.9)',
+          borderRadius: 5
+        },
+        {
+          label: 'Perempuan (%)',
+          data: data.female,
+          backgroundColor: 'rgba(99,102,241,0.9)',
+          borderRadius: 5
+        }
+      ]
+    },
+    options: {
+      responsive: true,
+      maintainAspectRatio: false,
+      scales: {
+        y: {
+          beginAtZero: true,
+          max: 100,
+          ticks: { callback: v => v + '%' }
+        }
+      },
+      plugins:{legend:{display:false}}
+    }
+  });
+</script>
+
+</body>
+</html>
